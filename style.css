@@ -1,0 +1,223 @@
+html{
+    scroll-behavior:smooth;
+}
+
+/* ===== BODY BACKGROUND ===== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    overflow-x: hidden;
+
+    background: linear-gradient(-45deg, #0f0c29, #302b63, #24243e, #000000);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 120px 20px 50px 20px;
+}
+
+/* ===== HERO SECTION ===== */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== HOME SECTION ===== */
+.home {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 120px 20px 60px 20px;
+    text-align: center;
+}
+
+/* ===== TEXT ===== */
+.typing {
+    font-size: 40px;
+    color: cyan;
+}
+
+.home-content h1 {
+    font-size: 40px;
+}
+
+.home-content h3 {
+    font-size: 24px;
+    color: #00f7ff;
+}
+
+.home-content p {
+    margin: 15px 0;
+}
+
+/* ===== BUTTON ===== */
+.btn{
+    padding:10px 20px;
+    background:cyan;
+    color:black;
+    text-decoration:none;
+    margin-top:20px;
+    display:inline-block;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:white;
+}
+
+/* ===== SKILL BAR ===== */
+.bar {
+    background: grey;
+    height: 10px;
+    width: 300px;
+}
+
+.fill {
+    background: cyan;
+    height: 10px;
+    animation: fillAnim 2s forwards;
+}
+
+.html { width: 90%; }
+.css { width: 80%; }
+.js { width: 70%; }
+
+/* ===== PROFILE IMAGE ===== */
+.profile-img {
+    width: 220px;
+    border-radius: 50%;
+    animation: float 4s ease-in-out infinite;
+    box-shadow: 0 0 25px rgba(0, 255, 255, 0.6);
+    transition:0.4s;
+}
+
+.profile-img:hover {
+    box-shadow: 0 0 50px cyan,
+                0 0 100px cyan,
+                0 0 150px cyan;
+    transform: scale(1.05);
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0px); }
+}
+
+/* ===== IMAGE BORDER ANIMATION ===== */
+.img-box {
+    display: inline-block;
+    padding: 5px;
+    border-radius: 50%;
+    background: linear-gradient(45deg, cyan, blue, purple, cyan);
+    background-size: 300% 300%;
+    animation: borderAnim 5s linear infinite;
+}
+
+@keyframes borderAnim {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 300% 50%; }
+}
+
+/* ===== NAVBAR ===== */
+.navbar{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 80px;
+    background:rgba(0,0,0,0.4);
+    backdrop-filter:blur(10px);
+    box-sizing:border-box;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.navbar a:hover{
+    color:cyan;
+    text-shadow:0 0 10px cyan;
+}
+
+.logo{
+    color:cyan;
+}
+
+/* ===== PROJECTS ===== */
+#projects{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap:20px;
+}
+
+.project-card{
+    background: rgba(255,255,255,0.05);
+    padding:20px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.project-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px cyan;
+}
+
+/* ===== SOCIAL LINKS ===== */
+.social-links{
+    margin-top:20px;
+}
+
+.social-links a{
+    display:inline-block;
+    margin:10px;
+    padding:10px 20px;
+    background:rgba(255,255,255,0.1);
+    border-radius:8px;
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.social-links a:hover{
+    background:cyan;
+    color:black;
+    box-shadow:0 0 15px cyan;
+}
+
+/* ===== FOOTER ===== */
+.footer{
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(10px);
+    border-radius:10px;
+}
